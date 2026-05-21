@@ -9,6 +9,9 @@ export const fetchData = async (file) => {
         }
 
         const data = await response.json()
+        if (file === 'updates.json') {
+  reject('Failed to load updates')
+}
         resolve(data)
       } catch (error) {
         reject(error)

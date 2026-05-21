@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Customisable dashboard released",
+    "version": "3.4.0"
+  },
+  {
+    "id": 2,
+    "title": "Personalised widgets support added",
+    "version": "3.4.0"
+  },
+  {
+    "id": 3,
+    "title": "Email notifications enabled",
+    "version": "3.4.0"
+  }
+]

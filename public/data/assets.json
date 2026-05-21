@@ -1,0 +1,15 @@
+[
+  {
+    "building": "Garuda Bhive",
+    "floors": [
+      {
+        "name": "Floor 1",
+        "assets": {
+          "healthy": 120,
+          "warning": 18,
+          "critical": 4
+        }
+      }
+    ]
+  }
+]
